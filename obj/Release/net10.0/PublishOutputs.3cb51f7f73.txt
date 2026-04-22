@@ -1,0 +1,7 @@
+C:\Users\ACER\Documents\clive\cliveAPI\clive\cliveAPI.exe
+C:\Users\ACER\Documents\clive\cliveAPI\clive\appsettings.Development.json
+C:\Users\ACER\Documents\clive\cliveAPI\clive\appsettings.json
+C:\Users\ACER\Documents\clive\cliveAPI\clive\cliveAPI.dll
+C:\Users\ACER\Documents\clive\cliveAPI\clive\cliveAPI.runtimeconfig.json
+C:\Users\ACER\Documents\clive\cliveAPI\clive\cliveAPI.pdb
+C:\Users\ACER\Documents\clive\cliveAPI\clive\cliveAPI.deps.json

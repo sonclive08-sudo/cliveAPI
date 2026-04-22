@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("cliveAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8343b926d25e5c55e61452707e783d42a9eddab8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ae1b71897da51cc1e87c8ba450957114f021079")]
 [assembly: System.Reflection.AssemblyProductAttribute("cliveAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("cliveAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
